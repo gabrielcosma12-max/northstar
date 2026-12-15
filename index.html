@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>North Star 2027</title>
+<meta name="theme-color" content="#0d1226">
+<meta name="apple-mobile-web-app-title" content="North Star">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+:root{--bg:#eef1f7;--card:#fff;--fg:#141b33;--mute:#59627e;--line:#d5dbea;--gold:#96660a;--gfill:#f2b632;--me:#3b55c9;--head:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1226;--card:#161d38;--fg:#e9ecf8;--mute:#9aa3c2;--line:#2a3358;--gold:#f2b632;--gfill:#f2b632;--me:#8da2ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1226;--card:#161d38;--fg:#e9ecf8;--mute:#9aa3c2;--line:#2a3358;--gold:#f2b632;--gfill:#f2b632;--me:#8da2ff;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.45 var(--body)}
+*{box-sizing:border-box}
+main{max-width:480px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px 96px}
+h1{font:600 22px var(--head);margin:0}
+h2{font:600 16px var(--head);margin:22px 0 8px}
+p{margin:4px 0}.mute{color:var(--mute);font-size:13px}
+.sky{display:block;width:100%;height:auto;margin:6px 0}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--gfill)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,select:focus-visible{outline:2px solid var(--me);outline-offset:2px}
+.nav button,.chip{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+li.done{opacity:.65}
+.name{flex:1;min-width:0}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.dots b{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--gold)}.dots b.on{background:var(--gfill)}
+.tap{width:48px;height:48px;border-radius:50%;border:2px solid var(--me);font:600 22px var(--head);color:var(--me);flex:none}
+.tap[disabled]{background:var(--me);color:var(--card);cursor:default}
+.undo{font-size:13px;color:var(--mute);text-decoration:underline;padding:6px 0}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));gap:4px}
+.tabs button{flex:1;max-width:120px;padding:11px 4px;border-radius:10px;font-weight:600;color:var(--mute)}
+.tabs button[aria-current="page"]{background:var(--bg);color:var(--fg)}
+[hidden]{display:none!important}
+body{margin:0;padding-top:env(safe-area-inset-top,0px)}
+.box{display:grid;gap:8px;margin-top:12px}
+input,select{font:16px var(--body);padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
+.small{font-size:13px;margin-top:14px}.small[aria-pressed="true"]{border-color:var(--gfill)}
+.tap[disabled]:not([data-ok]){background:none;color:var(--mute);border-color:var(--line)}
+.uid{font-family:monospace;word-break:break-all;user-select:all}
+.tabs button{font-size:13px}
+</style>
+</head>
+<body>
+<main id="app"><h1>North Star 2027</h1><p>Carregando…</p></main>
+<nav class="tabs" id="tabs" aria-label="Seções" hidden></nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>
